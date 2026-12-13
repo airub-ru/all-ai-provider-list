@@ -1,0 +1,36 @@
+{
+  "name": "airub",
+  "slug": "airub",
+  "aliases": [
+    "airub.ru"
+  ],
+  "category": "Gateway",
+  "website": "https://airub.ru",
+  "api_base_url": "https://api.airub.ru/v1",
+  "popular_models": [
+    "gpt-5.5",
+    "claude-sonnet-5-5",
+    "grok-4.7",
+    "gpt-5.4-mini"
+  ],
+  "env_variable": "AIRUB_API_KEY",
+  "openai_compatible": true,
+  "notes": "API gateway available from Russia: one API key for GPT, Claude, Gemini, Grok and other models; pay in roubles (card, SBP, bank transfer for companies). OpenAI-compatible Chat Completions, plus OpenAI Responses, Anthropic Messages and native Gemini endpoints. Docs (in Russian): https://airub.ru/docs",
+  "models": [
+    "gpt-5.5",
+    "gpt-5.4",
+    "gpt-5.4-mini",
+    "gpt-5.6-terra",
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "gpt-6.2-sol",
+    "gpt-6.2-astra",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5",
+    "claude-fable-5-2",
+    "claude-opus-5",
+    "claude-sonnet-5",
+    "grok-4.7"
+  ]
+}
